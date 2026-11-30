@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### November 2026
 
+- **[Nov 30](digests/2026/11/2026-11-30.md)** · [summary](digests/2026/11/2026-11-30-summary.md) — OpenAI countersued Apple, alleging it took hardware secrets via a rehired engineer and coerced suppliers
 - **[Nov 27](digests/2026/11/2026-11-27.md)** · [summary](digests/2026/11/2026-11-27-summary.md) — AI stocks rebounded into Black Friday's half-day session, with Anthropic back above its $83 IPO price premarket
 - **[Nov 26](digests/2026/11/2026-11-26.md)** · [summary](digests/2026/11/2026-11-26-summary.md) — The Nasdaq 100 briefly entered a bear market before closing down 0.6%, as Anthropic hit $73.85 and closed at $82.79
 - **[Nov 25](digests/2026/11/2026-11-25.md)** · [summary](digests/2026/11/2026-11-25-summary.md) — Axios says Anthropic and OpenAI staff doubt unreleased models can be released safely, as Anthropic closed below $83
