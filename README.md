@@ -28,6 +28,10 @@ The index below is generated from the files on disk after every merge — don't 
 ## Index
 
 <!-- BEGIN INDEX -->
+### December 2026
+
+- **[Dec 1](digests/2026/12/2026-12-01.md)** · [summary](digests/2026/12/2026-12-01-summary.md) — Anthropic pushed its next model's pretraining to January and shares closed at $106.45, up 15.9%
+
 ### November 2026
 
 - **[Nov 30](digests/2026/11/2026-11-30.md)** · [summary](digests/2026/11/2026-11-30-summary.md) — OpenAI countersued Apple, alleging it took hardware secrets via a rehired engineer and coerced suppliers
