@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 2](digests/2026/12/2026-12-02.md)** · [summary](digests/2026/12/2026-12-02-summary.md) — Amazon released Ergo, a 1.1-trillion-parameter open-weights model priced at $1/$3 per million tokens
 - **[Dec 1](digests/2026/12/2026-12-01.md)** · [summary](digests/2026/12/2026-12-01-summary.md) — Anthropic pushed its next model's pretraining to January and shares closed at $106.45, up 15.9%
 
 ### November 2026
