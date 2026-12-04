@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 4](digests/2026/12/2026-12-04.md)** · [summary](digests/2026/12/2026-12-04-summary.md) — Warren said Huang "demonstrably lied to Congress" and will seek a DOJ referral, as he admitted chips are being smuggled
 - **[Dec 3](digests/2026/12/2026-12-03.md)** · [summary](digests/2026/12/2026-12-03-summary.md) — Huang faces senators today after the DOJ subpoenaed Nvidia as a witness and House chairs said his lawyer contradicted…
 - **[Dec 2](digests/2026/12/2026-12-02.md)** · [summary](digests/2026/12/2026-12-02-summary.md) — Amazon released Ergo, a 1.1-trillion-parameter open-weights model priced at $1/$3 per million tokens
 - **[Dec 1](digests/2026/12/2026-12-01.md)** · [summary](digests/2026/12/2026-12-01-summary.md) — Anthropic pushed its next model's pretraining to January and shares closed at $106.45, up 15.9%
