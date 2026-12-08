@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 8](digests/2026/12/2026-12-08.md)** · [summary](digests/2026/12/2026-12-08-summary.md) — Anthropic fell 7.5% after Amodei ruled out a unilateral pause, as Claude went down for 53 minutes and Nvidia lost 5.7%
 - **[Dec 7](digests/2026/12/2026-12-07.md)** · [summary](digests/2026/12/2026-12-07-summary.md) — OpenAI and Anthropic confirmed unreleased models found encryption flaws, as Reuters says the NSA weighs research limits
 - **[Dec 4](digests/2026/12/2026-12-04.md)** · [summary](digests/2026/12/2026-12-04-summary.md) — Warren said Huang "demonstrably lied to Congress" and will seek a DOJ referral, as he admitted chips are being smuggled
 - **[Dec 3](digests/2026/12/2026-12-03.md)** · [summary](digests/2026/12/2026-12-03-summary.md) — Huang faces senators today after the DOJ subpoenaed Nvidia as a witness and House chairs said his lawyer contradicted…
