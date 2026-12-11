@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 11](digests/2026/12/2026-12-11.md)** · [summary](digests/2026/12/2026-12-11-summary.md) — Anthropic raised its misalignment risk rating and called automated AI R&D risk "uncertain," citing its internal Model 7
 - **[Dec 10](digests/2026/12/2026-12-10.md)** · [summary](digests/2026/12/2026-12-10-summary.md) — Nvidia's delayed 10-Q revealed a grand jury subpoena, SEC, DOJ and Commerce probes and possible "material" export fines
 - **[Dec 9](digests/2026/12/2026-12-09.md)** · [summary](digests/2026/12/2026-12-09-summary.md) — Anthropic barred Claude from developing ways to break widely used cryptography, saying the NSA did not ask for it
 - **[Dec 8](digests/2026/12/2026-12-08.md)** · [summary](digests/2026/12/2026-12-08-summary.md) — Anthropic fell 7.5% after Amodei ruled out a unilateral pause, as Claude went down for 53 minutes and Nvidia lost 5.7%
