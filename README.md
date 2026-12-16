@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 16](digests/2026/12/2026-12-16.md)** · [summary](digests/2026/12/2026-12-16-summary.md) — Trump told the G20 the US "totally rejects" a global AI regime as OpenAI pitched Washington a federal regulator
 - **[Dec 15](digests/2026/12/2026-12-15.md)** · [summary](digests/2026/12/2026-12-15-summary.md) — OpenAI's math repository now claims proofs of the abc, Riemann and Beal conjectures, none with outside sign-off
 - **[Dec 14](digests/2026/12/2026-12-14.md)** · [summary](digests/2026/12/2026-12-14-summary.md) — OpenAI launched GPT-6.3 Astra with native audio and video and a 24-hour Persistent mode at unchanged prices
 - **[Dec 11](digests/2026/12/2026-12-11.md)** · [summary](digests/2026/12/2026-12-11-summary.md) — Anthropic raised its misalignment risk rating and called automated AI R&D risk "uncertain," citing its internal Model 7
