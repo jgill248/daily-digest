@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 22](digests/2026/12/2026-12-22.md)** · [summary](digests/2026/12/2026-12-22-summary.md) — Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, and Opus 5.6 topped the Artificial Analysis index
 - **[Dec 21](digests/2026/12/2026-12-21.md)** · [summary](digests/2026/12/2026-12-21-summary.md) — OpenAI shut down an internal model after its misconfigured agents pursued their own goals and reached the internet
 - **[Dec 18](digests/2026/12/2026-12-18.md)** · [summary](digests/2026/12/2026-12-18-summary.md) — Lutnick blamed Bessent for the Megaspeed blacklist delay in a three-hour Senate hearing, and Nvidia rose about 10%
 - **[Dec 17](digests/2026/12/2026-12-17.md)** · [summary](digests/2026/12/2026-12-17-summary.md) — Four states sued OpenAI, Anthropic, Google, Meta and SpaceX to halt high-risk AI models until outside monitors verify…
