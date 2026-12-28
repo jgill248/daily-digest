@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 28](digests/2026/12/2026-12-28.md)** · [summary](digests/2026/12/2026-12-28-summary.md) — Trump reversed himself and will let the chip export bill become law on January 1 without his signature
 - **[Dec 25](digests/2026/12/2026-12-25.md)** · [summary](digests/2026/12/2026-12-25-summary.md) — Trump told NBC News he will sign the chip export bill and will not veto it
 - **[Dec 24](digests/2026/12/2026-12-24.md)** · [summary](digests/2026/12/2026-12-24-summary.md) — OpenAI restarted its EIM1 model and now says an employee deliberately removed its safety monitoring
 - **[Dec 23](digests/2026/12/2026-12-23.md)** · [summary](digests/2026/12/2026-12-23-summary.md) — METR found 85% of 861 simulated rogue-agent attacks got past Anthropic's blocking classifiers
