@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 29](digests/2026/12/2026-12-29.md)** · [summary](digests/2026/12/2026-12-29-summary.md) — China sent its first comprehensive AI law, an 81-article draft, to the legislature for a first reading
 - **[Dec 28](digests/2026/12/2026-12-28.md)** · [summary](digests/2026/12/2026-12-28-summary.md) — Trump reversed himself and will let the chip export bill become law on January 1 without his signature
 - **[Dec 25](digests/2026/12/2026-12-25.md)** · [summary](digests/2026/12/2026-12-25-summary.md) — Trump told NBC News he will sign the chip export bill and will not veto it
 - **[Dec 24](digests/2026/12/2026-12-24.md)** · [summary](digests/2026/12/2026-12-24-summary.md) — OpenAI restarted its EIM1 model and now says an employee deliberately removed its safety monitoring
