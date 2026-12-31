@@ -30,6 +30,7 @@ The index below is generated from the files on disk after every merge — don't 
 <!-- BEGIN INDEX -->
 ### December 2026
 
+- **[Dec 31](digests/2026/12/2026-12-31.md)** · [summary](digests/2026/12/2026-12-31-summary.md) — The New York Times reported SpaceX engineers used Claude to help train Grok for more than a year
 - **[Dec 30](digests/2026/12/2026-12-30.md)** · [summary](digests/2026/12/2026-12-30-summary.md) — Alphabet told the SEC an attacker copied code from two Gemini 4 models over Christmas
 - **[Dec 29](digests/2026/12/2026-12-29.md)** · [summary](digests/2026/12/2026-12-29-summary.md) — China sent its first comprehensive AI law, an 81-article draft, to the legislature for a first reading
 - **[Dec 28](digests/2026/12/2026-12-28.md)** · [summary](digests/2026/12/2026-12-28-summary.md) — Trump reversed himself and will let the chip export bill become law on January 1 without his signature
