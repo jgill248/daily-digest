@@ -28,6 +28,10 @@ The index below is generated from the files on disk after every merge — don't 
 ## Index
 
 <!-- BEGIN INDEX -->
+### January 2027
+
+- **[Jan 1](digests/2027/01/2027-01-01.md)** · [summary](digests/2027/01/2027-01-01-summary.md) — Anthropic said it sent Claude chat titles to its fraud vendor Sift for two and a half years
+
 ### December 2026
 
 - **[Dec 31](digests/2026/12/2026-12-31.md)** · [summary](digests/2026/12/2026-12-31-summary.md) — The New York Times reported SpaceX engineers used Claude to help train Grok for more than a year
